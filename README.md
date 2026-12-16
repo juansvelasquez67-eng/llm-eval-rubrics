@@ -20,7 +20,7 @@ response ──► code checks (exact, free)            ──┐
 | [Executive summary](tasks/02_exec_summary.json) | biggest change first, a so-what, no causal overreach | made-up cause or revenue impact |
 | [Data Q&A](tasks/03_data_qa.json) | answers the question, compares rates not volumes, shows the math | numbers not in the table |
 
-The grounding check accepts simple derived percentages (66 deals / 600 leads = 11%) and rejects anything else that is not in the source.
+The grounding check accepts figures an analyst can derive from two numbers in the same line or sentence of the source (share 66 / 600 = 11%, difference 4.8% − 3.1% = +1.7 pts, relative change 1,240 vs 1,310 = −5.3%, ratio 380 / 150 = 2.5x), ignores years and ordinals, and rejects anything else. Restricting pairs to one clause stops unrelated numbers from combining into a fake figure (a "20-minute call" and "5 minutes" would otherwise make "300%").
 
 ## Calibration
 

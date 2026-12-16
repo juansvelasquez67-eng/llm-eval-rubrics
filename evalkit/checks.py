@@ -6,11 +6,53 @@ from __future__ import annotations
 
 import re
 
-NUM = re.compile(r"(?<![\w.])[-+]?\$?\d[\d,]*(?:\.\d+)?%?")
+# A number token. Ordinals ("3rd", "21st") are not quantities, so they are skipped.
+NUM = re.compile(r"(?<![\w.])[-+\u2212]?\$?\d[\d,]*(?:\.\d+)?%?(?!\d|st\b|nd\b|rd\b|th\b)")
+# Clauses inside the source: a line, a ';'-separated part or a sentence. Derived numbers are
+# only built from pairs that sit in the same clause ("churn 4.8% vs 3.1%", "LATAM | 600 | 66"),
+# so unrelated figures (a "20-minute call" and "5 minutes") cannot combine into a fake "300%".
+CLAUSE = re.compile(r"[\n;]|(?<=[.!?])\s+")
 
 
 def _norm_number(tok: str) -> str:
-    return tok.replace("$", "").replace(",", "").replace("+", "").rstrip("%").rstrip(".")
+    return tok.replace("$", "").replace(",", "").lstrip("+-\u2212").rstrip("%.")
+
+
+def _value(tok: str) -> float | None:
+    try:
+        return float(_norm_number(tok))
+    except ValueError:
+        return None
+
+
+def _decimals(tok: str) -> int:
+    n = _norm_number(tok)
+    return len(n.split(".")[1]) if "." in n else 0
+
+
+def _derived(values: list[float]) -> set[float]:
+    """Numbers a careful analyst can compute from two source numbers a and b:
+    share a/b (as % and as ratio), absolute difference a-b ("+1.7 pts") and
+    relative change (a-b)/b ("fell 5.3%"). Signs are dropped: the response says
+    "fell" or "rose" in words."""
+    out: set[float] = set()
+    for a in values:
+        for b in values:
+            if a == b or not b:
+                continue
+            out |= {abs(a / b * 100), abs(a / b), abs(a - b), abs((a - b) / b * 100)}
+    return out
+
+
+def _is_year(tok: str) -> bool:
+    return tok.isdigit() and 1900 <= int(tok) <= 2100
+
+
+def _matches(tok: str, candidates: set[float]) -> bool:
+    """A response number matches a candidate when the candidate, rounded to the
+    precision the response used, gives the same value (11 matches 11.0, 5.3 matches 5.34)."""
+    v, d = _value(tok), _decimals(tok)
+    return v is not None and any(round(c, d) == v for c in candidates)
 
 
 def word_limit(response: str, context: str, max_words: int) -> tuple[bool, str]:
@@ -28,23 +70,26 @@ def must_not_include(response: str, context: str, terms: list[str]) -> tuple[boo
     return not found, "none found" if not found else f"found: {', '.join(found)}"
 
 
-def _derived_percentages(values: list[float]) -> set[str]:
-    """Percentages a careful analyst could compute from two source numbers (a / b)."""
-    out = set()
-    for a in values:
-        for b in values:
-            if b and 0 < a < b:
-                pct = a / b * 100
-                out |= {f"{round(pct)}", f"{pct:.1f}", f"{round(b / a, 1)}"}
-    return out
+def numbers_grounded(response: str, context: str, ignore: list[str] | None = None,
+                     ignore_years: bool = True, derive_scope: str = "clause") -> tuple[bool, str]:
+    """Every number in the response must be in the source or be derivable from two
+    source numbers (share, ratio, difference or relative change; see `_derived`).
+    Anything else is invented.
 
-
-def numbers_grounded(response: str, context: str) -> tuple[bool, str]:
-    """Every number in the response must come from the source, or be a simple
-    percentage of two source numbers (e.g. 66 / 600 = 11%). Anything else is invented."""
-    raw = [_norm_number(t) for t in NUM.findall(context)]
-    source = set(raw) | _derived_percentages([float(x) for x in raw if x.replace(".", "", 1).isdigit()])
-    invented = sorted({t for t in NUM.findall(response) if _norm_number(t) not in source})
+    Params: `ignore` lists tokens that never count (e.g. ["24/7"] parts),
+    `ignore_years` skips plain 1900-2100 integers ("Q4 2026"), `derive_scope` is
+    "clause" (pairs in the same line/sentence, default) or "all" (any two numbers)."""
+    ignored = {_norm_number(t) for t in (ignore or [])}
+    exact = {v for v in map(_value, NUM.findall(context)) if v is not None}
+    groups = [context] if derive_scope == "all" else CLAUSE.split(context)
+    derived: set[float] = set()
+    for g in groups:
+        derived |= _derived([abs(v) for v in map(_value, NUM.findall(g)) if v is not None])
+    invented = sorted({t for t in NUM.findall(response)
+                       if _norm_number(t) not in ignored
+                       and not (ignore_years and _is_year(_norm_number(t)) and "%" not in t)
+                       and _value(t) not in exact
+                       and not _matches(t, derived)})
     return not invented, "all numbers found in source" if not invented else f"not in source: {', '.join(invented)}"
 
 
