@@ -1,0 +1,2 @@
+# Runtime: only the judge needs a package; offline mode is pure standard library.
+anthropic>=2.22,<3

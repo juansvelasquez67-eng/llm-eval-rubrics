@@ -47,3 +47,9 @@ def test_bands():
 def test_every_task_points_to_a_rubric():
     rubrics, tasks = load("rubrics"), load("tasks")
     assert all(t["rubric"] in rubrics for t in tasks.values())
+
+
+def test_band_without_zero_floor_raises_a_clear_error():
+    import pytest
+    with pytest.raises(ValueError, match="floor 0"):
+        grade_band(0.1, {"excellent": 0.85, "acceptable": 0.6})
