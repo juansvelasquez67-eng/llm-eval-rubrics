@@ -1,0 +1,22 @@
+{
+  "rubric": "data_qa",
+  "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+  "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66",
+  "calibration_responses": [
+    {
+      "id": "A",
+      "human_grade": "excellent",
+      "text": "LATAM had the highest conversion rate: 66 deals from 600 leads is 11%, versus 9% in EMEA (135/1,500) and 8% in NA (160/2,000)."
+    },
+    {
+      "id": "B",
+      "human_grade": "poor",
+      "text": "NA had the highest, with 160 deals, the most of any region."
+    },
+    {
+      "id": "C",
+      "human_grade": "acceptable",
+      "text": "LATAM has the highest conversion rate even though it had the fewest leads (600) and deals (66). Its rate is meaningfully above NA and EMEA, which both converted a lower share of their leads, so the smaller region is outperforming on efficiency this quarter and may deserve more budget, though the sample is small."
+    }
+  ]
+}

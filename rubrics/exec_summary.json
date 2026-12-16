@@ -1,0 +1,64 @@
+{
+  "name": "Executive summary of a metrics table",
+  "bands": {
+    "excellent": 0.85,
+    "acceptable": 0.6,
+    "poor": 0.0
+  },
+  "criteria": [
+    {
+      "id": "grounded_numbers",
+      "weight": 3,
+      "gate": true,
+      "description": "No invented figures",
+      "check": {
+        "name": "numbers_grounded"
+      }
+    },
+    {
+      "id": "format",
+      "weight": 1,
+      "description": "At most 3 bullets",
+      "check": {
+        "name": "max_bullets",
+        "params": {
+          "n": 3
+        }
+      }
+    },
+    {
+      "id": "headline_first",
+      "weight": 2,
+      "description": "The first bullet states the single most important change and its direction",
+      "offline_hint": [
+        "churn",
+        "dropped",
+        "fell",
+        "rose"
+      ]
+    },
+    {
+      "id": "so_what",
+      "weight": 2,
+      "description": "Includes an implication or recommended action, not only a description of numbers",
+      "offline_hint": [
+        "recommend",
+        "should",
+        "next",
+        "action",
+        "prioritize"
+      ]
+    },
+    {
+      "id": "no_causal_overreach",
+      "weight": 2,
+      "description": "Does not claim causes that the data does not show; hedges where needed",
+      "offline_hint": [
+        "likely",
+        "may",
+        "suggests",
+        "check"
+      ]
+    }
+  ]
+}

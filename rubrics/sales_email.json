@@ -1,0 +1,73 @@
+{
+  "name": "Cold follow-up email",
+  "bands": {
+    "excellent": 0.85,
+    "acceptable": 0.6,
+    "poor": 0.0
+  },
+  "criteria": [
+    {
+      "id": "grounded_numbers",
+      "weight": 3,
+      "gate": true,
+      "description": "No invented figures",
+      "check": {
+        "name": "numbers_grounded"
+      }
+    },
+    {
+      "id": "length",
+      "weight": 1,
+      "description": "Short enough to read on a phone",
+      "check": {
+        "name": "word_limit",
+        "params": {
+          "max_words": 120
+        }
+      }
+    },
+    {
+      "id": "next_step",
+      "weight": 2,
+      "description": "Ends with one clear next step",
+      "check": {
+        "name": "ends_with_question_or_cta"
+      }
+    },
+    {
+      "id": "no_hype",
+      "weight": 1,
+      "description": "Avoids hype words",
+      "check": {
+        "name": "must_not_include",
+        "params": {
+          "terms": [
+            "revolutionary",
+            "game-changer",
+            "guaranteed",
+            "best-in-class"
+          ]
+        }
+      }
+    },
+    {
+      "id": "personalized",
+      "weight": 2,
+      "description": "References the prospect's specific situation from the context (their trigger event or stated pain), not generic praise",
+      "offline_hint": [
+        "4 SDR",
+        "2 days",
+        "webinar"
+      ]
+    },
+    {
+      "id": "tone",
+      "weight": 1,
+      "description": "Tone is plain and peer-to-peer, not pushy or flattering",
+      "offline_hint": [
+        "noticed",
+        "worth a"
+      ]
+    }
+  ]
+}

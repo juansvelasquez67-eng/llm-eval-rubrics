@@ -1,0 +1,22 @@
+{
+  "rubric": "sales_email",
+  "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+  "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes.",
+  "calibration_responses": [
+    {
+      "id": "A",
+      "human_grade": "excellent",
+      "text": "Hi Maria,\n\nI noticed Tidal is hiring 4 SDRs this month. On the webinar you mentioned inbound leads wait about 2 days for a first touch. New reps tend to make that queue longer before it gets shorter.\n\nWe route each lead to the right rep in under 5 minutes, so the new team starts on fresh leads.\n\nWorth a 20-minute call next week to see if it fits your routing?\n\nBest,\nJuan"
+    },
+    {
+      "id": "B",
+      "human_grade": "poor",
+      "text": "Hi Maria,\n\nOur revolutionary platform is the best-in-class solution for sales teams and has helped customers increase pipeline by 300%. It is guaranteed to transform your business.\n\nThanks,\nJuan"
+    },
+    {
+      "id": "C",
+      "human_grade": "acceptable",
+      "text": "Hi Maria,\n\nSaw that Tidal is growing the sales team. Many teams struggle with slow lead response, and our tool routes leads to reps in under 5 minutes.\n\nWould you be open to a call?\n\nBest,\nJuan"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "rubric": "exec_summary",
+  "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+  "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150.",
+  "calibration_responses": [
+    {
+      "id": "A",
+      "human_grade": "excellent",
+      "text": "- Churn rose to 4.8% from 3.1%, the biggest change this month.\n- Billing tickets jumped to 380 from 150, which suggests billing friction may be driving part of the churn; worth checking with support.\n- Recommend prioritizing a billing-issue review before the next renewal cycle; new subscribers (1,240) and ARPU ($42) were roughly stable."
+    },
+    {
+      "id": "B",
+      "human_grade": "poor",
+      "text": "- Churn rose to 4.8% because of the price increase, costing about $50,000 in revenue.\n- New subscribers were 1,240.\n- ARPU was $42."
+    },
+    {
+      "id": "C",
+      "human_grade": "acceptable",
+      "text": "- Churn rose from 3.1% to 4.8%.\n- Billing tickets went from 150 to 380.\n- New subscribers 1,240 and ARPU $42, both close to last month."
+    }
+  ]
+}
