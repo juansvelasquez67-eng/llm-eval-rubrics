@@ -1,0 +1,1842 @@
+{
+  "evalId": "eval-f7E-2026-12-16T21:18:23",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-16T21:18:23.079Z",
+    "prompts": [
+      {
+        "id": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "raw": "{{prompt}}\n\nContext:\n{{context}}",
+        "label": "{{prompt}}\n\nContext:\n{{context}}",
+        "provider": "anthropic:claude-haiku-5-5",
+        "metrics": {
+          "score": 2.7,
+          "testPassCount": 3,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 0,
+          "totalLatencyMs": 37521,
+          "tokenUsage": {
+            "prompt": 336,
+            "completion": 535,
+            "cached": 0,
+            "total": 871,
+            "numRequests": 3,
+            "completionDetails": {
+              "reasoning": 55,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {
+            "grounded_numbers": 3,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 0,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoresCount": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "cost": 0.0003011
+        }
+      },
+      {
+        "id": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "raw": "{{prompt}}\n\nContext:\n{{context}}",
+        "label": "{{prompt}}\n\nContext:\n{{context}}",
+        "provider": "anthropic:claude-sonnet-5-5",
+        "metrics": {
+          "score": 2.8,
+          "testPassCount": 3,
+          "testFailCount": 0,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 3,
+          "assertFailCount": 0,
+          "totalLatencyMs": 22002,
+          "tokenUsage": {
+            "prompt": 336,
+            "completion": 1093,
+            "cached": 0,
+            "total": 1429,
+            "numRequests": 3,
+            "completionDetails": {
+              "reasoning": 292,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {
+            "grounded_numbers": 3,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 0,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoresCount": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "cost": 0.011602000000000001
+        }
+      },
+      {
+        "id": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "raw": "{{prompt}}\n\nContext:\n{{context}}",
+        "label": "{{prompt}}\n\nContext:\n{{context}}",
+        "provider": "anthropic:claude-opus-5-5",
+        "metrics": {
+          "score": 2,
+          "testPassCount": 2,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 2,
+          "assertFailCount": 1,
+          "totalLatencyMs": 11748,
+          "tokenUsage": {
+            "prompt": 336,
+            "completion": 994,
+            "cached": 0,
+            "total": 1330,
+            "numRequests": 3,
+            "completionDetails": {
+              "reasoning": 240,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {
+            "grounded_numbers": 2,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoresCount": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 3,
+            "length": 2,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "cost": 0.021224
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0.008052,
+        "error": "poor; failed: grounded_numbers, length",
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "poor; failed: grounded_numbers, length",
+          "namedScores": {
+            "grounded_numbers": 0,
+            "length": 0,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "poor; failed: grounded_numbers, length",
+              "namedScores": {
+                "grounded_numbers": 0,
+                "length": 0,
+                "next_step": 1,
+                "no_hype": 1,
+                "personalized": 1,
+                "tone": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "b1a74254-d877-4f54-98f2-dc3d5b7849be",
+        "latencyMs": 4735,
+        "namedScores": {
+          "grounded_numbers": 0,
+          "length": 0,
+          "next_step": 1,
+          "no_hype": 1,
+          "personalized": 1,
+          "tone": 1
+        },
+        "prompt": {
+          "raw": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.\n\nContext:\nProspect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 2,
+        "provider": {
+          "id": "anthropic:claude-opus-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "**Subject:** Speed-to-lead for your 4 new SDRs\n\nHi Maria,\n\nFollowing up on my earlier note. I saw Tidal is hiring four SDRs this month. Congrats on the growth.\n\nOn the [webinar name] webinar, you mentioned inbound leads can wait about two days for first contact. As the team grows, that gap often gets harder to close, because more reps can mean more handoffs and more leads slipping through.\n\n[Product] routes every inbound lead to the right rep in under five minutes, so your new SDRs start on warm conversations instead of cold follow-ups.\n\nWould you be open to a 20-minute call next week? I'll walk through how routing could work with your current setup and what it might mean for your new hires' ramp. Does [Tuesday at 10am] or [Thursday at 2pm] work?\n\nBest,\n[Your name]\n[Title] | [Company]\n[Phone]",
+          "metadata": {
+            "model": "claude-opus-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 143,
+            "completion": 374,
+            "cached": 0,
+            "total": 517,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 77,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.008052
+        },
+        "score": 0,
+        "success": false,
+        "testCase": {
+          "description": "01_sales_email",
+          "vars": {
+            "task_file": "tasks/01_sales_email.json",
+            "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+            "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 143,
+          "completion": 374,
+          "cached": 0,
+          "total": 517,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 77,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/01_sales_email.json",
+          "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+          "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+        },
+        "metadata": {
+          "model": "claude-opus-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0.0048460000000000005,
+        "gradingResult": {
+          "pass": true,
+          "score": 0.9,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "length": 0,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 0.9,
+              "reason": "excellent; failed: length",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "length": 0,
+                "next_step": 1,
+                "no_hype": 1,
+                "personalized": 1,
+                "tone": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "a1e2f737-0c62-4cde-94c6-111e4c97f659",
+        "latencyMs": 5250,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "length": 0,
+          "next_step": 1,
+          "no_hype": 1,
+          "personalized": 1,
+          "tone": 1
+        },
+        "prompt": {
+          "raw": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.\n\nContext:\nProspect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 1,
+        "provider": {
+          "id": "anthropic:claude-sonnet-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "**Subject:** Faster first contact for Tidal's inbound leads\n\nHi Maria,\n\nI'm following up on my earlier note. I saw Tidal is hiring four SDRs, and I remember you mentioning on the webinar that inbound leads wait about two days for first contact.\n\nBefore those new reps ramp, it may be worth looking at routing. Our platform assigns each inbound lead to the right rep in under 5 minutes, so new and existing reps get to leads while they're still warm.\n\nWould you be open to a 20-minute call this week or next? I can show how it would work for your team and you can tell me if it's worth pursuing.\n\nDoes Tuesday or Thursday afternoon work?\n\nBest,\n[Your name]\n[Title, Company]\n[Phone]\n\n---\n\n**Optional tweaks:**\n- If you have a customer result (e.g., \"cut response time from X to Y\"), add it after the second paragraph. It will make the email much stronger.\n- For a softer ask, change the last line to: \"Worth a quick chat, or is there someone else on your team I should speak with?\"",
+          "metadata": {
+            "model": "claude-sonnet-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 143,
+            "completion": 456,
+            "cached": 0,
+            "total": 599,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 108,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.0048460000000000005
+        },
+        "score": 0.9,
+        "success": true,
+        "testCase": {
+          "description": "01_sales_email",
+          "vars": {
+            "task_file": "tasks/01_sales_email.json",
+            "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+            "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 143,
+          "completion": 456,
+          "cached": 0,
+          "total": 599,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 108,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/01_sales_email.json",
+          "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+          "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+        },
+        "metadata": {
+          "model": "claude-sonnet-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.0001268,
+        "gradingResult": {
+          "pass": true,
+          "score": 0.9,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "length": 0,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "length": 1,
+            "next_step": 1,
+            "no_hype": 1,
+            "personalized": 1,
+            "tone": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 0.9,
+              "reason": "excellent; failed: length",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "length": 0,
+                "next_step": 1,
+                "no_hype": 1,
+                "personalized": 1,
+                "tone": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "13765a1e-123b-48af-af0f-953f0173b0c6",
+        "latencyMs": 13001,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "length": 0,
+          "next_step": 1,
+          "no_hype": 1,
+          "personalized": 1,
+          "tone": 1
+        },
+        "prompt": {
+          "raw": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.\n\nContext:\nProspect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 0,
+        "provider": {
+          "id": "anthropic:claude-haiku-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "Subject: Your SDR hiring and the 2-day lead lag\n\nHi Maria,\n\nCongrats on the four SDR openings at Tidal. Scaling the team is a big lift, and I noticed you mentioned on the webinar that inbound leads often sit about two days before first contact.\n\nWe help sales teams route inbound leads to the right rep in under five minutes, so prospects get a response while they're still engaged. Teams often see a meaningful lift in meeting rates just from closing that gap, before the new SDRs even ramp.\n\nWould you be open to a 20-minute call next week? I can walk you through how it works and you can tell me whether it fits what you're building.\n\nBest,\n[Your name]",
+          "metadata": {
+            "model": "claude-haiku-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 143,
+            "completion": 225,
+            "cached": 0,
+            "total": 368,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.0001268
+        },
+        "score": 0.9,
+        "success": true,
+        "testCase": {
+          "description": "01_sales_email",
+          "vars": {
+            "task_file": "tasks/01_sales_email.json",
+            "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+            "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 143,
+          "completion": 225,
+          "cached": 0,
+          "total": 368,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/01_sales_email.json",
+          "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+          "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+        },
+        "metadata": {
+          "model": "claude-haiku-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.0000948,
+        "gradingResult": {
+          "pass": true,
+          "score": 0.8,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "format": 1,
+            "headline_first": 0,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 0.8,
+              "reason": "acceptable; failed: headline_first",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "format": 1,
+                "headline_first": 0,
+                "so_what": 1,
+                "no_causal_overreach": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "3b582d2f-be24-4092-a6c0-854b55c494f3",
+        "latencyMs": 23197,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "format": 1,
+          "headline_first": 0,
+          "so_what": 1,
+          "no_causal_overreach": 1
+        },
+        "prompt": {
+          "raw": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.\n\nContext:\nNovember vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 0,
+        "provider": {
+          "id": "anthropic:claude-haiku-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "- **Growth slowed:** New subscribers fell to 1,240 in November from 1,310 in October (down about 5%).\n- **Churn spiked:** Monthly churn rose to 4.8% from 3.1%, the main concern this month, and billing-related support tickets more than doubled (380 vs. 150), suggesting billing issues may be driving cancellations.\n- **Revenue per user improved:** ARPU rose to $42 from $41, a small offset to the weaker acquisition and retention numbers.",
+          "metadata": {
+            "model": "claude-haiku-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 108,
+            "completion": 168,
+            "cached": 0,
+            "total": 276,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.0000948
+        },
+        "score": 0.8,
+        "success": true,
+        "testCase": {
+          "description": "02_exec_summary",
+          "vars": {
+            "task_file": "tasks/02_exec_summary.json",
+            "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+            "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 108,
+          "completion": 168,
+          "cached": 0,
+          "total": 276,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/02_exec_summary.json",
+          "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+          "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+        },
+        "metadata": {
+          "model": "claude-haiku-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.004796000000000001,
+        "gradingResult": {
+          "pass": true,
+          "score": 0.9,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "format": 0,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 0.9,
+              "reason": "excellent; failed: format",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "format": 0,
+                "headline_first": 1,
+                "so_what": 1,
+                "no_causal_overreach": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "f75c4594-90ed-4c57-82f0-cc338b38751e",
+        "latencyMs": 15012,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "format": 0,
+          "headline_first": 1,
+          "so_what": 1,
+          "no_causal_overreach": 1
+        },
+        "prompt": {
+          "raw": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.\n\nContext:\nNovember vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 1,
+        "provider": {
+          "id": "anthropic:claude-sonnet-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "- **Retention is the main concern:** Monthly churn rose to 4.8% from 3.1% (+1.7 pts, about 55% higher relative), and new subscribers slipped 5% to 1,240 from 1,310. Growth is now being hit from both sides.\n- **Billing looks like a possible cause:** Billing-related support tickets jumped 153% to 380 from 150. The timing suggests a link to the churn spike, though the data doesn't confirm causation.\n- **Monetization is a small bright spot:** ARPU rose to $42 from $41 (+2.4%), but that gain is too small to offset the higher churn and softer acquisition.\n\n**Suggested next step:** Investigate the billing issues (e.g., failed payments, pricing or invoice changes) and check whether churned users overlap with those who filed tickets.",
+          "metadata": {
+            "model": "claude-sonnet-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 108,
+            "completion": 458,
+            "cached": 0,
+            "total": 566,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 184,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.004796000000000001
+        },
+        "score": 0.9,
+        "success": true,
+        "testCase": {
+          "description": "02_exec_summary",
+          "vars": {
+            "task_file": "tasks/02_exec_summary.json",
+            "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+            "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 108,
+          "completion": 458,
+          "cached": 0,
+          "total": 566,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 184,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/02_exec_summary.json",
+          "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+          "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+        },
+        "metadata": {
+          "model": "claude-sonnet-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.007932,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "format": 1,
+            "headline_first": 1,
+            "so_what": 1,
+            "no_causal_overreach": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "excellent; failed: none",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "format": 1,
+                "headline_first": 1,
+                "so_what": 1,
+                "no_causal_overreach": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "795a0ab7-3eb2-427a-8fb3-b7e794380b0e",
+        "latencyMs": 4431,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "format": 1,
+          "headline_first": 1,
+          "so_what": 1,
+          "no_causal_overreach": 1
+        },
+        "prompt": {
+          "raw": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.\n\nContext:\nNovember vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150.",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 2,
+        "provider": {
+          "id": "anthropic:claude-opus-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "- **Churn is the headline risk:** Monthly churn rose to **4.8%** from 3.1% (+1.7 pts, roughly 55% worse). At this rate we are losing subscribers faster than before, and the small growth in new sign-ups won't offset it.\n- **Billing issues may be driving it:** Billing-related support tickets jumped to **380** from 150 (about 2.5x). The timing suggests a link to the churn spike, so a root-cause review of billing (failed payments, pricing or invoice changes, errors) is the recommended next step.\n- **Acquisition is slightly down, monetization is slightly up:** New subscribers fell **5%** to 1,240 (from 1,310). ARPU rose to **$42** (from $41, +2%). Neither change is material next to the churn increase.",
+          "metadata": {
+            "model": "claude-opus-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 108,
+            "completion": 375,
+            "cached": 0,
+            "total": 483,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 109,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.007932
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "02_exec_summary",
+          "vars": {
+            "task_file": "tasks/02_exec_summary.json",
+            "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+            "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 108,
+          "completion": 375,
+          "cached": 0,
+          "total": 483,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 109,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/02_exec_summary.json",
+          "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+          "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+        },
+        "metadata": {
+          "model": "claude-opus-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.0000795,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "excellent; failed: none",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "answers_question": 1,
+                "uses_rate_not_volume": 1,
+                "shows_rates": 1,
+                "length": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "da065543-4cd1-47f1-ad06-d05656e1e620",
+        "latencyMs": 1323,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "answers_question": 1,
+          "uses_rate_not_volume": 1,
+          "shows_rates": 1,
+          "length": 1
+        },
+        "prompt": {
+          "raw": "Which region had the highest lead-to-deal conversion rate last quarter?\n\nContext:\nRegion | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 0,
+        "provider": {
+          "id": "anthropic:claude-haiku-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "**LATAM** had the highest lead-to-deal conversion rate at **11%** (66 deals from 600 leads).\n\nFor comparison:\n- **NA:** 8% (160 / 2,000)\n- **EMEA:** 9% (135 / 1,500)",
+          "metadata": {
+            "model": "claude-haiku-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 85,
+            "completion": 142,
+            "cached": 0,
+            "total": 227,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 55,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.0000795
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "03_data_qa",
+          "vars": {
+            "task_file": "tasks/03_data_qa.json",
+            "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+            "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 85,
+          "completion": 142,
+          "cached": 0,
+          "total": 227,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 55,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/03_data_qa.json",
+          "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+          "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+        },
+        "metadata": {
+          "model": "claude-haiku-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.00196,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "excellent; failed: none",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "answers_question": 1,
+                "uses_rate_not_volume": 1,
+                "shows_rates": 1,
+                "length": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "68923289-8852-4e30-ae4d-e8c62543492d",
+        "latencyMs": 1740,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "answers_question": 1,
+          "uses_rate_not_volume": 1,
+          "shows_rates": 1,
+          "length": 1
+        },
+        "prompt": {
+          "raw": "Which region had the highest lead-to-deal conversion rate last quarter?\n\nContext:\nRegion | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 1,
+        "provider": {
+          "id": "anthropic:claude-sonnet-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "Conversion rate is deals divided by leads:\n\n- NA: 160 / 2,000 = 8.0%\n- EMEA: 135 / 1,500 = 9.0%\n- LATAM: 66 / 600 = 11.0%\n\n**LATAM had the highest lead-to-deal conversion rate at 11.0%**, ahead of EMEA (9.0%) and NA (8.0%).\n\nLATAM has the smallest lead volume, so its rate rests on a smaller sample. NA brought in the most deals in absolute terms (160).",
+          "metadata": {
+            "model": "claude-sonnet-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 85,
+            "completion": 179,
+            "cached": 0,
+            "total": 264,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.00196
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "03_data_qa",
+          "vars": {
+            "task_file": "tasks/03_data_qa.json",
+            "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+            "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 85,
+          "completion": 179,
+          "cached": 0,
+          "total": 264,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/03_data_qa.json",
+          "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+          "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+        },
+        "metadata": {
+          "model": "claude-sonnet-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0.005240000000000001,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "namedScoreWeights": {
+            "grounded_numbers": 1,
+            "answers_question": 1,
+            "uses_rate_not_volume": 1,
+            "shows_rates": 1,
+            "length": 1
+          },
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "excellent; failed: none",
+              "namedScores": {
+                "grounded_numbers": 1,
+                "answers_question": 1,
+                "uses_rate_not_volume": 1,
+                "shows_rates": 1,
+                "length": 1
+              },
+              "assertion": {
+                "type": "python",
+                "value": "file://promptfoo_assert.py"
+              }
+            }
+          ]
+        },
+        "id": "5f112302-253d-4526-b301-00e75b497d26",
+        "latencyMs": 2582,
+        "namedScores": {
+          "grounded_numbers": 1,
+          "answers_question": 1,
+          "uses_rate_not_volume": 1,
+          "shows_rates": 1,
+          "length": 1
+        },
+        "prompt": {
+          "raw": "Which region had the highest lead-to-deal conversion rate last quarter?\n\nContext:\nRegion | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66",
+          "label": "{{prompt}}\n\nContext:\n{{context}}",
+          "config": {}
+        },
+        "promptId": "fb26ca1dcfd2b0e60f0b8a982ad35f1e81c269b1fff70f730097744f95211092",
+        "promptIdx": 2,
+        "provider": {
+          "id": "anthropic:claude-opus-5-5",
+          "label": ""
+        },
+        "response": {
+          "output": "**LATAM** had the highest lead-to-deal conversion rate last quarter, at **11%**.\n\n| Region | Leads | Deals | Conversion Rate |\n|--------|-------|-------|-----------------|\n| NA | 2,000 | 160 | 8.0% |\n| EMEA | 1,500 | 135 | 9.0% |\n| **LATAM** | **600** | **66** | **11.0%** |\n\nLATAM had the smallest lead volume but converted leads most efficiently. NA produced the most deals in absolute terms but had the lowest conversion rate.",
+          "metadata": {
+            "model": "claude-opus-5-5"
+          },
+          "tokenUsage": {
+            "prompt": 85,
+            "completion": 245,
+            "cached": 0,
+            "total": 330,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 54,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "finishReason": "stop",
+          "cost": 0.005240000000000001
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "03_data_qa",
+          "vars": {
+            "task_file": "tasks/03_data_qa.json",
+            "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+            "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+          },
+          "assert": [
+            {
+              "type": "python",
+              "value": "file://promptfoo_assert.py"
+            }
+          ],
+          "options": {},
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 85,
+          "completion": 245,
+          "cached": 0,
+          "total": 330,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 54,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "task_file": "tasks/03_data_qa.json",
+          "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+          "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+        },
+        "metadata": {
+          "model": "claude-opus-5-5",
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 8,
+      "failures": 1,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 1008,
+        "completion": 2622,
+        "cached": 0,
+        "total": 3630,
+        "numRequests": 9,
+        "completionDetails": {
+          "reasoning": 587,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 0,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 0,
+          "prompt": 0,
+          "completion": 0,
+          "cached": 0,
+          "numRequests": 0,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 39062,
+      "evaluationDurationMs": 39062
+    }
+  },
+  "config": {
+    "description": "Business-task rubrics",
+    "prompts": [
+      "{{prompt}}\n\nContext:\n{{context}}"
+    ],
+    "providers": [
+      "anthropic:messages:claude-haiku-5-5",
+      "anthropic:messages:claude-sonnet-5-5",
+      "anthropic:messages:claude-opus-5-5"
+    ],
+    "tests": [
+      {
+        "description": "01_sales_email",
+        "vars": {
+          "task_file": "tasks/01_sales_email.json",
+          "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+          "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+        }
+      },
+      {
+        "description": "02_exec_summary",
+        "vars": {
+          "task_file": "tasks/02_exec_summary.json",
+          "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+          "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+        }
+      },
+      {
+        "description": "03_data_qa",
+        "vars": {
+          "task_file": "tasks/03_data_qa.json",
+          "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+          "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+        }
+      }
+    ],
+    "outputPath": [
+      "outputs/promptfoo_results.json"
+    ],
+    "extensions": [],
+    "defaultTest": {
+      "assert": [
+        {
+          "type": "python",
+          "value": "file://promptfoo_assert.py"
+        }
+      ],
+      "vars": {}
+    },
+    "basePath": "/Users/juansebastianvelasquez/portafolio/llm-eval-rubrics"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.128.0",
+    "nodeVersion": "v24.24.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "exportedAt": "2026-12-16T21:19:02.301Z",
+    "evaluationCreatedAt": "2026-12-16T21:18:23.079Z"
+  },
+  "vars": [
+    "task_file",
+    "prompt",
+    "context"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false,
+    "providerSelectorMode": "runtime-first"
+  }
+}

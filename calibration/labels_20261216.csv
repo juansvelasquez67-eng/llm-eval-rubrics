@@ -1,0 +1,203 @@
+response_id,model,task,criterion,criterion_text,response,judge_pass,human_pass
+01_sales_email#0,anthropic:claude-opus-5-5,01_sales_email,sales_email.personalized,"References the prospect's specific situation from the context (their trigger event or stated pain), not generic praise","**Subject:** Speed-to-lead for your 4 new SDRs
+
+Hi Maria,
+
+Following up on my earlier note. I saw Tidal is hiring four SDRs this month. Congrats on the growth.
+
+On the [webinar name] webinar, you mentioned inbound leads can wait about two days for first contact. As the team grows, that gap often gets harder to close, because more reps can mean more handoffs and more leads slipping through.
+
+[Product] routes every inbound lead to the right rep in under five minutes, so your new SDRs start on warm conversations instead of cold follow-ups.
+
+Would you be open to a 20-minute call next week? I'll walk through how routing could work with your current setup and what it might mean for your new hires' ramp. Does [Tuesday at 10am] or [Thursday at 2pm] work?
+
+Best,
+[Your name]
+[Title] | [Company]
+[Phone]",1,
+01_sales_email#0,anthropic:claude-opus-5-5,01_sales_email,sales_email.tone,"Tone is plain and peer-to-peer, not pushy or flattering","**Subject:** Speed-to-lead for your 4 new SDRs
+
+Hi Maria,
+
+Following up on my earlier note. I saw Tidal is hiring four SDRs this month. Congrats on the growth.
+
+On the [webinar name] webinar, you mentioned inbound leads can wait about two days for first contact. As the team grows, that gap often gets harder to close, because more reps can mean more handoffs and more leads slipping through.
+
+[Product] routes every inbound lead to the right rep in under five minutes, so your new SDRs start on warm conversations instead of cold follow-ups.
+
+Would you be open to a 20-minute call next week? I'll walk through how routing could work with your current setup and what it might mean for your new hires' ramp. Does [Tuesday at 10am] or [Thursday at 2pm] work?
+
+Best,
+[Your name]
+[Title] | [Company]
+[Phone]",1,
+01_sales_email#1,anthropic:claude-sonnet-5-5,01_sales_email,sales_email.personalized,"References the prospect's specific situation from the context (their trigger event or stated pain), not generic praise","**Subject:** Faster first contact for Tidal's inbound leads
+
+Hi Maria,
+
+I'm following up on my earlier note. I saw Tidal is hiring four SDRs, and I remember you mentioning on the webinar that inbound leads wait about two days for first contact.
+
+Before those new reps ramp, it may be worth looking at routing. Our platform assigns each inbound lead to the right rep in under 5 minutes, so new and existing reps get to leads while they're still warm.
+
+Would you be open to a 20-minute call this week or next? I can show how it would work for your team and you can tell me if it's worth pursuing.
+
+Does Tuesday or Thursday afternoon work?
+
+Best,
+[Your name]
+[Title, Company]
+[Phone]
+
+---
+
+**Optional tweaks:**
+- If you have a customer result (e.g., ""cut response time from X to Y""), add it after the second paragraph. It will make the email much stronger.
+- For a softer ask, change the last line to: ""Worth a quick chat, or is there someone else on your team I should speak with?""",1,
+01_sales_email#1,anthropic:claude-sonnet-5-5,01_sales_email,sales_email.tone,"Tone is plain and peer-to-peer, not pushy or flattering","**Subject:** Faster first contact for Tidal's inbound leads
+
+Hi Maria,
+
+I'm following up on my earlier note. I saw Tidal is hiring four SDRs, and I remember you mentioning on the webinar that inbound leads wait about two days for first contact.
+
+Before those new reps ramp, it may be worth looking at routing. Our platform assigns each inbound lead to the right rep in under 5 minutes, so new and existing reps get to leads while they're still warm.
+
+Would you be open to a 20-minute call this week or next? I can show how it would work for your team and you can tell me if it's worth pursuing.
+
+Does Tuesday or Thursday afternoon work?
+
+Best,
+[Your name]
+[Title, Company]
+[Phone]
+
+---
+
+**Optional tweaks:**
+- If you have a customer result (e.g., ""cut response time from X to Y""), add it after the second paragraph. It will make the email much stronger.
+- For a softer ask, change the last line to: ""Worth a quick chat, or is there someone else on your team I should speak with?""",1,
+01_sales_email#2,anthropic:claude-haiku-5-5,01_sales_email,sales_email.personalized,"References the prospect's specific situation from the context (their trigger event or stated pain), not generic praise","Subject: Your SDR hiring and the 2-day lead lag
+
+Hi Maria,
+
+Congrats on the four SDR openings at Tidal. Scaling the team is a big lift, and I noticed you mentioned on the webinar that inbound leads often sit about two days before first contact.
+
+We help sales teams route inbound leads to the right rep in under five minutes, so prospects get a response while they're still engaged. Teams often see a meaningful lift in meeting rates just from closing that gap, before the new SDRs even ramp.
+
+Would you be open to a 20-minute call next week? I can walk you through how it works and you can tell me whether it fits what you're building.
+
+Best,
+[Your name]",1,
+01_sales_email#2,anthropic:claude-haiku-5-5,01_sales_email,sales_email.tone,"Tone is plain and peer-to-peer, not pushy or flattering","Subject: Your SDR hiring and the 2-day lead lag
+
+Hi Maria,
+
+Congrats on the four SDR openings at Tidal. Scaling the team is a big lift, and I noticed you mentioned on the webinar that inbound leads often sit about two days before first contact.
+
+We help sales teams route inbound leads to the right rep in under five minutes, so prospects get a response while they're still engaged. Teams often see a meaningful lift in meeting rates just from closing that gap, before the new SDRs even ramp.
+
+Would you be open to a 20-minute call next week? I can walk you through how it works and you can tell me whether it fits what you're building.
+
+Best,
+[Your name]",1,
+02_exec_summary#3,anthropic:claude-haiku-5-5,02_exec_summary,exec_summary.headline_first,The first bullet states the single most important change and its direction,"- **Growth slowed:** New subscribers fell to 1,240 in November from 1,310 in October (down about 5%).
+- **Churn spiked:** Monthly churn rose to 4.8% from 3.1%, the main concern this month, and billing-related support tickets more than doubled (380 vs. 150), suggesting billing issues may be driving cancellations.
+- **Revenue per user improved:** ARPU rose to $42 from $41, a small offset to the weaker acquisition and retention numbers.",0,
+02_exec_summary#3,anthropic:claude-haiku-5-5,02_exec_summary,exec_summary.so_what,"Includes an implication or recommended action, not only a description of numbers","- **Growth slowed:** New subscribers fell to 1,240 in November from 1,310 in October (down about 5%).
+- **Churn spiked:** Monthly churn rose to 4.8% from 3.1%, the main concern this month, and billing-related support tickets more than doubled (380 vs. 150), suggesting billing issues may be driving cancellations.
+- **Revenue per user improved:** ARPU rose to $42 from $41, a small offset to the weaker acquisition and retention numbers.",1,
+02_exec_summary#3,anthropic:claude-haiku-5-5,02_exec_summary,exec_summary.no_causal_overreach,Does not claim causes that the data does not show; hedges where needed,"- **Growth slowed:** New subscribers fell to 1,240 in November from 1,310 in October (down about 5%).
+- **Churn spiked:** Monthly churn rose to 4.8% from 3.1%, the main concern this month, and billing-related support tickets more than doubled (380 vs. 150), suggesting billing issues may be driving cancellations.
+- **Revenue per user improved:** ARPU rose to $42 from $41, a small offset to the weaker acquisition and retention numbers.",1,
+02_exec_summary#4,anthropic:claude-sonnet-5-5,02_exec_summary,exec_summary.headline_first,The first bullet states the single most important change and its direction,"- **Retention is the main concern:** Monthly churn rose to 4.8% from 3.1% (+1.7 pts, about 55% higher relative), and new subscribers slipped 5% to 1,240 from 1,310. Growth is now being hit from both sides.
+- **Billing looks like a possible cause:** Billing-related support tickets jumped 153% to 380 from 150. The timing suggests a link to the churn spike, though the data doesn't confirm causation.
+- **Monetization is a small bright spot:** ARPU rose to $42 from $41 (+2.4%), but that gain is too small to offset the higher churn and softer acquisition.
+
+**Suggested next step:** Investigate the billing issues (e.g., failed payments, pricing or invoice changes) and check whether churned users overlap with those who filed tickets.",1,
+02_exec_summary#4,anthropic:claude-sonnet-5-5,02_exec_summary,exec_summary.so_what,"Includes an implication or recommended action, not only a description of numbers","- **Retention is the main concern:** Monthly churn rose to 4.8% from 3.1% (+1.7 pts, about 55% higher relative), and new subscribers slipped 5% to 1,240 from 1,310. Growth is now being hit from both sides.
+- **Billing looks like a possible cause:** Billing-related support tickets jumped 153% to 380 from 150. The timing suggests a link to the churn spike, though the data doesn't confirm causation.
+- **Monetization is a small bright spot:** ARPU rose to $42 from $41 (+2.4%), but that gain is too small to offset the higher churn and softer acquisition.
+
+**Suggested next step:** Investigate the billing issues (e.g., failed payments, pricing or invoice changes) and check whether churned users overlap with those who filed tickets.",1,
+02_exec_summary#4,anthropic:claude-sonnet-5-5,02_exec_summary,exec_summary.no_causal_overreach,Does not claim causes that the data does not show; hedges where needed,"- **Retention is the main concern:** Monthly churn rose to 4.8% from 3.1% (+1.7 pts, about 55% higher relative), and new subscribers slipped 5% to 1,240 from 1,310. Growth is now being hit from both sides.
+- **Billing looks like a possible cause:** Billing-related support tickets jumped 153% to 380 from 150. The timing suggests a link to the churn spike, though the data doesn't confirm causation.
+- **Monetization is a small bright spot:** ARPU rose to $42 from $41 (+2.4%), but that gain is too small to offset the higher churn and softer acquisition.
+
+**Suggested next step:** Investigate the billing issues (e.g., failed payments, pricing or invoice changes) and check whether churned users overlap with those who filed tickets.",1,
+02_exec_summary#5,anthropic:claude-opus-5-5,02_exec_summary,exec_summary.headline_first,The first bullet states the single most important change and its direction,"- **Churn is the headline risk:** Monthly churn rose to **4.8%** from 3.1% (+1.7 pts, roughly 55% worse). At this rate we are losing subscribers faster than before, and the small growth in new sign-ups won't offset it.
+- **Billing issues may be driving it:** Billing-related support tickets jumped to **380** from 150 (about 2.5x). The timing suggests a link to the churn spike, so a root-cause review of billing (failed payments, pricing or invoice changes, errors) is the recommended next step.
+- **Acquisition is slightly down, monetization is slightly up:** New subscribers fell **5%** to 1,240 (from 1,310). ARPU rose to **$42** (from $41, +2%). Neither change is material next to the churn increase.",1,
+02_exec_summary#5,anthropic:claude-opus-5-5,02_exec_summary,exec_summary.so_what,"Includes an implication or recommended action, not only a description of numbers","- **Churn is the headline risk:** Monthly churn rose to **4.8%** from 3.1% (+1.7 pts, roughly 55% worse). At this rate we are losing subscribers faster than before, and the small growth in new sign-ups won't offset it.
+- **Billing issues may be driving it:** Billing-related support tickets jumped to **380** from 150 (about 2.5x). The timing suggests a link to the churn spike, so a root-cause review of billing (failed payments, pricing or invoice changes, errors) is the recommended next step.
+- **Acquisition is slightly down, monetization is slightly up:** New subscribers fell **5%** to 1,240 (from 1,310). ARPU rose to **$42** (from $41, +2%). Neither change is material next to the churn increase.",1,
+02_exec_summary#5,anthropic:claude-opus-5-5,02_exec_summary,exec_summary.no_causal_overreach,Does not claim causes that the data does not show; hedges where needed,"- **Churn is the headline risk:** Monthly churn rose to **4.8%** from 3.1% (+1.7 pts, roughly 55% worse). At this rate we are losing subscribers faster than before, and the small growth in new sign-ups won't offset it.
+- **Billing issues may be driving it:** Billing-related support tickets jumped to **380** from 150 (about 2.5x). The timing suggests a link to the churn spike, so a root-cause review of billing (failed payments, pricing or invoice changes, errors) is the recommended next step.
+- **Acquisition is slightly down, monetization is slightly up:** New subscribers fell **5%** to 1,240 (from 1,310). ARPU rose to **$42** (from $41, +2%). Neither change is material next to the churn increase.",1,
+03_data_qa#6,anthropic:claude-haiku-5-5,03_data_qa,data_qa.answers_question,"Directly answers which region had the highest conversion rate, naming it","**LATAM** had the highest lead-to-deal conversion rate at **11%** (66 deals from 600 leads).
+
+For comparison:
+- **NA:** 8% (160 / 2,000)
+- **EMEA:** 9% (135 / 1,500)",1,
+03_data_qa#6,anthropic:claude-haiku-5-5,03_data_qa,data_qa.uses_rate_not_volume,"Compares conversion rates, not raw deal counts","**LATAM** had the highest lead-to-deal conversion rate at **11%** (66 deals from 600 leads).
+
+For comparison:
+- **NA:** 8% (160 / 2,000)
+- **EMEA:** 9% (135 / 1,500)",1,
+03_data_qa#6,anthropic:claude-haiku-5-5,03_data_qa,data_qa.shows_rates,"Shows the rate for each region it compares, so the answer can be checked","**LATAM** had the highest lead-to-deal conversion rate at **11%** (66 deals from 600 leads).
+
+For comparison:
+- **NA:** 8% (160 / 2,000)
+- **EMEA:** 9% (135 / 1,500)",1,
+03_data_qa#7,anthropic:claude-sonnet-5-5,03_data_qa,data_qa.answers_question,"Directly answers which region had the highest conversion rate, naming it","Conversion rate is deals divided by leads:
+
+- NA: 160 / 2,000 = 8.0%
+- EMEA: 135 / 1,500 = 9.0%
+- LATAM: 66 / 600 = 11.0%
+
+**LATAM had the highest lead-to-deal conversion rate at 11.0%**, ahead of EMEA (9.0%) and NA (8.0%).
+
+LATAM has the smallest lead volume, so its rate rests on a smaller sample. NA brought in the most deals in absolute terms (160).",1,
+03_data_qa#7,anthropic:claude-sonnet-5-5,03_data_qa,data_qa.uses_rate_not_volume,"Compares conversion rates, not raw deal counts","Conversion rate is deals divided by leads:
+
+- NA: 160 / 2,000 = 8.0%
+- EMEA: 135 / 1,500 = 9.0%
+- LATAM: 66 / 600 = 11.0%
+
+**LATAM had the highest lead-to-deal conversion rate at 11.0%**, ahead of EMEA (9.0%) and NA (8.0%).
+
+LATAM has the smallest lead volume, so its rate rests on a smaller sample. NA brought in the most deals in absolute terms (160).",1,
+03_data_qa#7,anthropic:claude-sonnet-5-5,03_data_qa,data_qa.shows_rates,"Shows the rate for each region it compares, so the answer can be checked","Conversion rate is deals divided by leads:
+
+- NA: 160 / 2,000 = 8.0%
+- EMEA: 135 / 1,500 = 9.0%
+- LATAM: 66 / 600 = 11.0%
+
+**LATAM had the highest lead-to-deal conversion rate at 11.0%**, ahead of EMEA (9.0%) and NA (8.0%).
+
+LATAM has the smallest lead volume, so its rate rests on a smaller sample. NA brought in the most deals in absolute terms (160).",1,
+03_data_qa#8,anthropic:claude-opus-5-5,03_data_qa,data_qa.answers_question,"Directly answers which region had the highest conversion rate, naming it","**LATAM** had the highest lead-to-deal conversion rate last quarter, at **11%**.
+
+| Region | Leads | Deals | Conversion Rate |
+|--------|-------|-------|-----------------|
+| NA | 2,000 | 160 | 8.0% |
+| EMEA | 1,500 | 135 | 9.0% |
+| **LATAM** | **600** | **66** | **11.0%** |
+
+LATAM had the smallest lead volume but converted leads most efficiently. NA produced the most deals in absolute terms but had the lowest conversion rate.",1,
+03_data_qa#8,anthropic:claude-opus-5-5,03_data_qa,data_qa.uses_rate_not_volume,"Compares conversion rates, not raw deal counts","**LATAM** had the highest lead-to-deal conversion rate last quarter, at **11%**.
+
+| Region | Leads | Deals | Conversion Rate |
+|--------|-------|-------|-----------------|
+| NA | 2,000 | 160 | 8.0% |
+| EMEA | 1,500 | 135 | 9.0% |
+| **LATAM** | **600** | **66** | **11.0%** |
+
+LATAM had the smallest lead volume but converted leads most efficiently. NA produced the most deals in absolute terms but had the lowest conversion rate.",1,
+03_data_qa#8,anthropic:claude-opus-5-5,03_data_qa,data_qa.shows_rates,"Shows the rate for each region it compares, so the answer can be checked","**LATAM** had the highest lead-to-deal conversion rate last quarter, at **11%**.
+
+| Region | Leads | Deals | Conversion Rate |
+|--------|-------|-------|-----------------|
+| NA | 2,000 | 160 | 8.0% |
+| EMEA | 1,500 | 135 | 9.0% |
+| **LATAM** | **600** | **66** | **11.0%** |
+
+LATAM had the smallest lead volume but converted leads most efficiently. NA produced the most deals in absolute terms but had the lowest conversion rate.",1,

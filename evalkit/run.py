@@ -1,4 +1,4 @@
-"""Score responses with weighted rubrics and check the rubric against human grades.
+"""Score responses with weighted rubrics and check the rubric against reference grades.
 
     python -m evalkit.run              # offline (deterministic checks + keyword judge)
     python -m evalkit.run --judge claude
@@ -55,7 +55,7 @@ def grade_band(score: float, bands: dict) -> str:
 
 
 def calibrate(judge_name: str, judge_model: str | None = None) -> str:
-    """Score every calibration response and compare with the human grades.
+    """Score every calibration response and compare with the reference grades.
     Returns the Markdown report."""
     rubrics, tasks = load("rubrics"), load("tasks")
     claude = ClaudeJudge(model=judge_model) if judge_name == "claude" else None
@@ -88,13 +88,13 @@ def calibrate(judge_name: str, judge_model: str | None = None) -> str:
     kappa = cohen_kappa(bands_r, bands_h, order=order)
     model = f" (`{claude.model}`)" if claude else ""
     lines = ["# Rubric calibration report", "",
-             f"Judge: `{judge_name}`{model} · Responses: {len(rows)} · Agreement with human grade: "
+             f"Judge: `{judge_name}`{model} · Responses: {len(rows)} · Agreement with reference grade: "
              f"**{agree}/{len(bands_r)} ({agree / max(len(bands_r), 1):.0%})** · "
              f"Cohen's kappa (linear-weighted, {' < '.join(order)}): "
              f"**{'n/a' if kappa is None else f'{kappa:.2f}'}**"]
     if review:
         lines.append(f"\n{review} response(s) had judge errors and are excluded from agreement; see failed criteria.")
-    lines += ["", "| task | response | score | rubric grade | human grade | failed criteria |",
+    lines += ["", "| task | response | score | rubric grade | reference grade | failed criteria |",
               "|---|---|---:|---|---|---|"]
     lines += [f"| {t} | {r} | {s:.2f} | {b} | {h} | {f} |" for t, r, s, b, h, f in rows]
     lines += ["", "## Per-criterion agreement with human labels", ""]

@@ -1,8 +1,8 @@
 # Rubric calibration report
 
-Judge: `offline` · Responses: 9 · Agreement with human grade: **9/9 (100%)** · Cohen's kappa (linear-weighted, poor < acceptable < excellent): **1.00**
+Judge: `offline` · Responses: 9 · Agreement with reference grade: **9/9 (100%)** · Cohen's kappa (linear-weighted, poor < acceptable < excellent): **1.00**
 
-| task | response | score | rubric grade | human grade | failed criteria |
+| task | response | score | rubric grade | reference grade | failed criteria |
 |---|---|---:|---|---|---|
 | 01_sales_email | A | 1.00 | excellent | excellent | - |
 | 01_sales_email | B | 0.00 | poor | poor | grounded_numbers, next_step, no_hype, personalized, tone |
