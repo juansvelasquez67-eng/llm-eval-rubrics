@@ -1,0 +1,172 @@
+{
+ "_note": "Trimmed from a real `promptfoo eval -c ci/promptfoo-smoke.yaml` run (echo provider, offline judge). Shape fixture only; not model results.",
+ "results": {
+  "results": [
+   {
+    "provider": {
+     "id": "echo",
+     "label": ""
+    },
+    "vars": {
+     "task_file": "tasks/01_sales_email.json",
+     "prompt": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.",
+     "context": "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
+    },
+    "response": {
+     "output": "Write a short follow-up email to the prospect below. Goal: get a 20-minute call.\n\nContext:\nProspect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes.",
+     "tokenUsage": {
+      "total": 0
+     }
+    },
+    "latencyMs": 5,
+    "cost": 0,
+    "score": 0.7,
+    "success": true,
+    "namedScores": {
+     "grounded_numbers": 1,
+     "length": 1,
+     "next_step": 0,
+     "no_hype": 1,
+     "personalized": 1,
+     "tone": 0
+    },
+    "gradingResult": {
+     "pass": true,
+     "score": 0.7,
+     "reason": "All assertions passed",
+     "namedScores": {
+      "grounded_numbers": 1,
+      "length": 1,
+      "next_step": 0,
+      "no_hype": 1,
+      "personalized": 1,
+      "tone": 0
+     },
+     "componentResults": [
+      {
+       "pass": true,
+       "score": 0.7,
+       "reason": "acceptable; failed: next_step, tone",
+       "namedScores": {
+        "grounded_numbers": 1,
+        "length": 1,
+        "next_step": 0,
+        "no_hype": 1,
+        "personalized": 1,
+        "tone": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "provider": {
+     "id": "echo",
+     "label": ""
+    },
+    "vars": {
+     "task_file": "tasks/02_exec_summary.json",
+     "prompt": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.",
+     "context": "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
+    },
+    "response": {
+     "output": "Summarize this month's subscription metrics for the CEO in at most 3 bullets.\n\nContext:\nNovember vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150.",
+     "tokenUsage": {
+      "total": 0
+     }
+    },
+    "latencyMs": 3,
+    "cost": 0,
+    "score": 0.5,
+    "success": false,
+    "namedScores": {
+     "grounded_numbers": 1,
+     "format": 0,
+     "headline_first": 1,
+     "so_what": 0,
+     "no_causal_overreach": 0
+    },
+    "gradingResult": {
+     "pass": false,
+     "score": 0.5,
+     "reason": "poor; failed: format, so_what, no_causal_overreach",
+     "namedScores": {
+      "grounded_numbers": 1,
+      "format": 0,
+      "headline_first": 1,
+      "so_what": 0,
+      "no_causal_overreach": 0
+     },
+     "componentResults": [
+      {
+       "pass": false,
+       "score": 0.5,
+       "reason": "poor; failed: format, so_what, no_causal_overreach",
+       "namedScores": {
+        "grounded_numbers": 1,
+        "format": 0,
+        "headline_first": 1,
+        "so_what": 0,
+        "no_causal_overreach": 0
+       }
+      }
+     ]
+    }
+   },
+   {
+    "provider": {
+     "id": "echo",
+     "label": ""
+    },
+    "vars": {
+     "task_file": "tasks/03_data_qa.json",
+     "prompt": "Which region had the highest lead-to-deal conversion rate last quarter?",
+     "context": "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+    },
+    "response": {
+     "output": "Which region had the highest lead-to-deal conversion rate last quarter?\n\nContext:\nRegion | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66",
+     "tokenUsage": {
+      "total": 0
+     }
+    },
+    "latencyMs": 3,
+    "cost": 0,
+    "score": 0.545,
+    "success": false,
+    "namedScores": {
+     "grounded_numbers": 1,
+     "answers_question": 0,
+     "uses_rate_not_volume": 1,
+     "shows_rates": 0,
+     "length": 1
+    },
+    "gradingResult": {
+     "pass": false,
+     "score": 0.545,
+     "reason": "poor; failed: answers_question, shows_rates",
+     "namedScores": {
+      "grounded_numbers": 1,
+      "answers_question": 0,
+      "uses_rate_not_volume": 1,
+      "shows_rates": 0,
+      "length": 1
+     },
+     "componentResults": [
+      {
+       "pass": false,
+       "score": 0.545,
+       "reason": "poor; failed: answers_question, shows_rates",
+       "namedScores": {
+        "grounded_numbers": 1,
+        "answers_question": 0,
+        "uses_rate_not_volume": 1,
+        "shows_rates": 0,
+        "length": 1
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
