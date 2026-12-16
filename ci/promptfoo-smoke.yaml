@@ -1,0 +1,13 @@
+# Keyless wiring check for CI: the `echo` provider returns the prompt, and
+# EVAL_JUDGE=offline makes the rubric assertion use the keyword judge.
+# It proves promptfoo loads tasks/ and runs promptfoo_assert.py; it says nothing about model quality.
+description: Smoke test (no API key)
+prompts:
+  - "{{prompt}}\n\nContext:\n{{context}}"
+providers:
+  - echo
+defaultTest:
+  assert:
+    - type: python
+      value: file://../promptfoo_assert.py
+tests: file://../promptfoo_tests.py:generate_tests

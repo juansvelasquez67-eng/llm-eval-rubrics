@@ -1,27 +1,16 @@
 # Run the same tasks against several models with promptfoo (https://github.com/promptfoo/promptfoo, MIT).
-#   npx promptfoo@latest eval && npx promptfoo@latest view
-# Needs ANTHROPIC_API_KEY / OPENAI_API_KEY / GOOGLE_API_KEY for the providers you keep.
+#   make live          (or: npx promptfoo@0.128.0 eval && npx promptfoo@0.128.0 view)
+# Needs ANTHROPIC_API_KEY. To compare other vendors, add e.g. `openai:<model-id>` and set its key.
 description: Business-task rubrics
 prompts:
   - "{{prompt}}\n\nContext:\n{{context}}"
-providers:  # edit to the model ids you want to compare
+providers:  # three models from one vendor so a single API key is enough
+  - anthropic:messages:claude-haiku-5-5
   - anthropic:messages:claude-sonnet-5-5
-  - openai:gpt-5
-  - google:gemini-2.5-pro
+  - anthropic:messages:claude-opus-5-5
 defaultTest:
   assert:
     - type: python
       value: file://promptfoo_assert.py
-tests:
-  - vars:
-      task_file: tasks/01_sales_email.json
-      prompt: "Write a short follow-up email to the prospect below. Goal: get a 20-minute call."
-      context: "Prospect: Maria Lopez, VP Sales at Tidal Logistics (fictional). Trigger: they posted 4 SDR job openings this month. Pain mentioned on a webinar: inbound leads wait about 2 days before first contact. Our product routes leads to reps in under 5 minutes."
-  - vars:
-      task_file: tasks/02_exec_summary.json
-      prompt: "Summarize this month's subscription metrics for the CEO in at most 3 bullets."
-      context: "November vs October: new subscribers 1,240 vs 1,310; monthly churn 4.8% vs 3.1%; ARPU $42 vs $41; support tickets about billing 380 vs 150."
-  - vars:
-      task_file: tasks/03_data_qa.json
-      prompt: "Which region had the highest lead-to-deal conversion rate last quarter?"
-      context: "Region | Leads | Deals\nNA | 2,000 | 160\nEMEA | 1,500 | 135\nLATAM | 600 | 66"
+# Prompts and contexts come from tasks/*.json (single source of truth).
+tests: file://promptfoo_tests.py:generate_tests
