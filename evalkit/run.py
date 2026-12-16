@@ -9,6 +9,7 @@ import argparse
 import json
 from pathlib import Path
 
+from .agreement import cohen_kappa, per_criterion, table as agreement_table
 from .checks import REGISTRY
 from .judge import ClaudeJudge, KeywordJudge
 
@@ -53,35 +54,68 @@ def grade_band(score: float, bands: dict) -> str:
     raise ValueError(f"score {score} is below every band floor {bands}; add a band with floor 0")
 
 
-def main() -> None:
-    p = argparse.ArgumentParser()
-    p.add_argument("--judge", choices=["offline", "claude"], default="offline")
-    args = p.parse_args()
+def calibrate(judge_name: str, judge_model: str | None = None) -> str:
+    """Score every calibration response and compare with the human grades.
+    Returns the Markdown report."""
     rubrics, tasks = load("rubrics"), load("tasks")
+    claude = ClaudeJudge(model=judge_model) if judge_name == "claude" else None
 
-    rows, agree = [], 0
+    rows, bands_h, bands_r, crit_rows, review = [], [], [], [], 0
+    band_order: dict[str, float] = {}
     for tid, task in tasks.items():
         rubric = rubrics[task["rubric"]]
+        band_order.update(rubric["bands"])
         hints = {c["description"]: c.get("offline_hint", []) for c in rubric["criteria"]}
-        judge = ClaudeJudge() if args.judge == "claude" else KeywordJudge(hints)
+        judge = claude or KeywordJudge(hints)
         for resp in task["calibration_responses"]:
             r = score_response(task, rubric, resp["text"], judge)
             band = grade_band(r["score"], rubric["bands"])
-            agree += band == resp["human_grade"]
+            review += r["needs_review"]
+            if not r["needs_review"]:  # an ungraded criterion would bias the band
+                bands_r.append(band)
+                bands_h.append(resp["human_grade"])
+            # Optional per-criterion human labels: {"criterion_id": true/false}
+            for c in r["criteria"]:
+                if c["id"] in resp.get("human_labels", {}) and c["status"] != "error":
+                    crit_rows.append({"criterion": f"{task['rubric']}.{c['id']}", "judge": c["pass"],
+                                      "human": bool(resp["human_labels"][c["id"]])})
             failed = [c["id"] for c in r["criteria"] if c["status"] == "fail"]
             failed += [f"{e} (judge error)" for e in r["errors"]]
             rows.append((tid, resp["id"], r["score"], band, resp["human_grade"], ", ".join(failed) or "-"))
 
+    agree = sum(a == b for a, b in zip(bands_r, bands_h))
+    order = sorted(band_order, key=band_order.get)
+    kappa = cohen_kappa(bands_r, bands_h, order=order)
+    model = f" (`{claude.model}`)" if claude else ""
     lines = ["# Rubric calibration report", "",
-             f"Judge: `{args.judge}` · Responses: {len(rows)} · Agreement with human grade: "
-             f"**{agree}/{len(rows)} ({agree / len(rows):.0%})**", "",
-             "| task | response | score | rubric grade | human grade | failed criteria |",
-             "|---|---|---:|---|---|---|"]
+             f"Judge: `{judge_name}`{model} · Responses: {len(rows)} · Agreement with human grade: "
+             f"**{agree}/{len(bands_r)} ({agree / max(len(bands_r), 1):.0%})** · "
+             f"Cohen's kappa (linear-weighted, {' < '.join(order)}): "
+             f"**{'n/a' if kappa is None else f'{kappa:.2f}'}**"]
+    if review:
+        lines.append(f"\n{review} response(s) had judge errors and are excluded from agreement; see failed criteria.")
+    lines += ["", "| task | response | score | rubric grade | human grade | failed criteria |",
+              "|---|---|---:|---|---|---|"]
     lines += [f"| {t} | {r} | {s:.2f} | {b} | {h} | {f} |" for t, r, s, b, h, f in rows]
+    lines += ["", "## Per-criterion agreement with human labels", ""]
+    if crit_rows:
+        lines += agreement_table(per_criterion(crit_rows))
+    else:
+        lines.append("No per-criterion human labels in `tasks/*.json` (`human_labels`). "
+                     "Per-criterion agreement on fresh model responses: `python -m evalkit.agreement`.")
+    return "\n".join(lines) + "\n"
+
+
+def main() -> None:
+    p = argparse.ArgumentParser()
+    p.add_argument("--judge", choices=["offline", "claude"], default="offline")
+    p.add_argument("--judge-model", default=None, help="Claude model id for --judge claude (default: JUDGE_MODEL or claude-haiku-5-5)")
+    args = p.parse_args()
+    report = calibrate(args.judge, args.judge_model)
     out = ROOT / "outputs" / f"calibration_{args.judge}.md"
     out.parent.mkdir(exist_ok=True)
-    out.write_text("\n".join(lines) + "\n")
-    print(out.read_text())
+    out.write_text(report)
+    print(report)
 
 
 if __name__ == "__main__":
