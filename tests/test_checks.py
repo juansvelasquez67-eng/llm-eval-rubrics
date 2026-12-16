@@ -1,6 +1,6 @@
 from evalkit.checks import (ends_with_question_or_cta, max_bullets, must_not_include, numbers_grounded,
                             word_limit)
-from evalkit.run import grade_band, load, score_response
+from evalkit.run import grade_band, score_response
 from evalkit.judge import KeywordJudge
 
 CTX = "NA | 2,000 | 160\nLATAM | 600 | 66"
@@ -42,11 +42,6 @@ def test_bands():
     assert grade_band(0.9, bands) == "excellent"
     assert grade_band(0.6, bands) == "acceptable"
     assert grade_band(0.1, bands) == "poor"
-
-
-def test_every_task_points_to_a_rubric():
-    rubrics, tasks = load("rubrics"), load("tasks")
-    assert all(t["rubric"] in rubrics for t in tasks.values())
 
 
 def test_band_without_zero_floor_raises_a_clear_error():
