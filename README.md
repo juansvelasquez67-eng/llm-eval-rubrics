@@ -98,3 +98,5 @@ Add a task: drop a JSON in `tasks/` with `prompt`, `context`, `rubric` and a few
 ## About
 
 Built by Juan Sebastián Velásquez, data analyst who evaluates and compares LLM tools and builds agents for business teams. MIT license.
+
+Built with Claude Code as a pair programmer: I set the requirements, business rules and acceptance tests, and reviewed every change.
